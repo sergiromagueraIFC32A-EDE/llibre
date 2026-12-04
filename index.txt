@@ -3,3 +3,4 @@ Capítol 2: Flux de treball bàsic
 Capítol 3: Gestió de branques
 Capítol 4: Repositoris remots
 Capítol 5: Conceptes avançats
+Capitol ALTERN: Funcionament amb Visual Studio
